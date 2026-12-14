@@ -149,6 +149,50 @@ flick hurts (-0.028) and long off-blocks are catastrophic
 that is the maximum-scientific-outcome answer, not 8/8 by
 moving bars.
 
+## v0.5.0 — Linked traumas, eureka, rank, rewards + competition (seed 909, 6/8; robustness seed 1010, 7/8)
+
+Jean's idea (2026-12-14): "Does an super intelligence
+membrane can create multiple link traumas for higher
+crystallize output eureka moments and higher self-knowing
+performance rank achievements. Also explore rewards +
+competition efficiency system in self-knowing". The
+"super intelligence membrane" is the v0.2.0 combined system
+(targeted flips + self-knowing toward the healthy
+reference). Multiple linked vs unlinked weak clusters,
+matched weak count 6: linked geometries finish higher
+under combined treatment (E1 linked mean - single +0.013,
+E2 linked - unlinked +0.032, both PASS) — but the honest
+reading is geometry, not challenge-driven crystallization:
+linked3 starts highest at g0 (CI 0.361, Hamming 6) and
+gain-from-g0 does not favour linked (linked gains
++0.302/+0.292 vs unlinked +0.319/+0.288). At matched weak
+count, cluster linkage does not accelerate crystallization.
+Eureka jumps (1-gen CI gain >= 0.05) are real and specific:
+~3.8/lineage in combined trauma arms vs 2.8 untreated and
+0.36 no-shock (E3 PASS), mean size ~0.08, median timing
+g32-44 combined vs g50-59 untreated. Rank achievements do
+NOT materialize (E4 FAIL): trauma-descendant rank
+percentile is flat g10->g200 (+0.028, bar 0.10), only
+3.7% of linked2 lineages overtake the no-shock median,
+no-shock stays top-ranked (0.777). Rewards + competition:
+tournament selection is far more dose-efficient than
+independent self-knowing at identical total dose (AUC
++0.134, CI200 0.769 vs 0.607, generations to CI 0.60:
+41 vs 167; E5 PASS) — bought with diversity collapse
+(0.013 vs 0.185; E7 PASS). Dose allocation: need-based
+(rescue the weak) beats reward-proportional
+(rich-get-richer) without selection (+0.015 AUC), and
+allocation is irrelevant under tournament (spread 0.002;
+E6 PASS). Null E8 FAILS narrowly: shuffled-reference
+tournament reaches CI200 0.750, only -0.018 below healthy
+(bar -0.020) and +0.143 above independent healthy —
+selection alone, even with a meaningless reference, does
+most of the work; reference information adds speed (AUC
+0.632 vs 0.671), not the endpoint. Robustness seed 1010
+scores 7/8: same E4 rank FAIL (+0.028, overtake 7.3%),
+E8 passes there (-0.053) — the scored E8 miss is
+seed-sensitive, the rank verdict is not.
+
 ## Files
 
 - `prereg_v0.1.0.md` — frozen claims C1-C10, falsification
@@ -180,6 +224,14 @@ moving bars.
   kept out of the package.
 - `test_resonance.py` — pytest suite.
 - `results_v0.4.0.md` / `.json` — measured results.
+- `prereg_v0.5.0.md` — frozen claims E1-E8, pilot seed 399.
+- `superintel.py` — v0.5.0 linked-trauma / eureka / rank /
+  competition arms (imports genflip.py and selfknow.py;
+  earlier files intact).
+- `run_v050.py` — scored run, seed 909. Robustness seed
+  1010 kept out of the package.
+- `test_superintel.py` — pytest suite.
+- `results_v0.5.0.md` / `.json` — measured results.
 
 ## Honest limits
 
