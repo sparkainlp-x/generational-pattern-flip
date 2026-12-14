@@ -104,6 +104,51 @@ stated in prereg). Shuffled-reference flick falls below
 flipped-only (C8): rhythm without information does not
 crystallize.
 
+## v0.4.0 — Hunt for resonance (seed 707, 5/8; robustness seed 808, 4/8)
+
+Jean's ask (2026-12-13): "How to make 8/8 test ok. Explore
+all possible for Do all logic for maximum scientific
+outcomes". Honest frame: v0.3.0 bars were not moved and
+v0.3.0 was not re-scored; 8/8 there would have required an
+interior dwell peak beating T1 and T32 by >= 0.005. v0.4.0
+explored every legitimate resonance mechanism in six
+blocks: duty cycle at long dwell, amplitude x period
+surface (amp 0.15-0.60 x dwell 1-32), finer dwells 20-64 at
+cycle-complete horizons, intrinsic-timescale matching
+(kappa 0.05/0.10/0.20, sigma 0.35/0.50/0.70), lived-
+reference refresh rhythm, rhythm x noise, and C2 at pop
+1024. Resonance is absent everywhere explored: no interior
+ridge on the surface (D2 FAIL both seeds; best interior
+margins over the nearer endpoint <= +0.006) and no
+timescale-matched moving peak (D3 FAIL both seeds). The
+v0.3.0 T32 jump is explained (D1 PASS both seeds): finer
+T32 diff vs steady is +0.012 at g100 but -0.011 at the
+cycle-complete horizon H192 (robustness +0.023 / -0.007) —
+finite-horizon dose/phase imbalance, plus amplitude
+concentration at matched dose (duty25 amp0.60 beats
+duty75 amp0.20 by +0.026 scored / +0.009 robustness; full
+duty ordering D5 passes scored, fails robustness on the
+duty50/duty75 step). C2 is resolved (D4 PASS both seeds):
+dose-matched flick T1-16 beats steady by +0.0054, 95% CI
+[+0.0022, +0.0087] at pop 1024 (robustness +0.0047) — a
+real, small rhythm gain, not resonance. Lived reference
+(population-best, no founder information) beats never-
+refresh by +0.025/+0.029 and trails the exact founder by
+-0.055/-0.042; refresh-period sub-claim D6 fails scored
+(T64 as good as T1-16 at pop 160) and passes robustness —
+seed/pop-sensitive. Nulls D7 pass scored (shuffled
+-0.031/-0.027 vs flipped-only), fail robustness marginally
+(+0.003/+0.008). Best legitimate dose-matched configuration
+(D8 PASS both seeds, best-of-set bias disclosed): scored
+on32_duty25_amp060 (32 generations on at 0.60, 96 off;
+gain +0.015 over steady), robustness surface
+flick_amp0.30_T2 (+0.021). Rhythm x noise: at sigma 0.70
+flick hurts (-0.028) and long off-blocks are catastrophic
+(T32 CI 0.197 vs steady 0.331); at sigma 0.35 flick gains
++0.005. Clean negative on resonance, mechanism identified:
+that is the maximum-scientific-outcome answer, not 8/8 by
+moving bars.
+
 ## Files
 
 - `prereg_v0.1.0.md` — frozen claims C1-C10, falsification
@@ -128,6 +173,13 @@ crystallize.
   kept out of the package.
 - `test_flick.py` — pytest suite.
 - `results_v0.3.0.md` / `.json` — measured results.
+- `prereg_v0.4.0.md` — frozen claims D1-D8, pilot seed 199.
+- `resonance.py` — v0.4.0 six-block exploration (imports
+  genflip.py and selfknow.py; earlier files intact).
+- `run_v040.py` — scored run, seed 707. Robustness seed 808
+  kept out of the package.
+- `test_resonance.py` — pytest suite.
+- `results_v0.4.0.md` / `.json` — measured results.
 
 ## Honest limits
 
@@ -136,11 +188,15 @@ Classical toy only. "Trauma", "generations", "specimen",
 "flick", "tic-tac" are metaphors for pattern-copying
 dynamics. NO claims about real trauma, genetics,
 epigenetics, psychology, consciousness, or human evolution.
-One lattice, one shock geometry, one operating point, one
-duty cycle (50%, v0.3.0); the healthy reference is the exact
-founder pattern (information-carrying control, not a
-demonstrated physical mechanism). Impulse arms confound
-period with amplitude by construction.
+One lattice, one shock geometry, one operating point (v0.4.0 varies kappa,
+sigma, amplitude, duty cycle and dwell around it); the
+healthy reference is the exact founder pattern
+(information-carrying control, not a demonstrated physical
+mechanism); the lived reference is population-best by
+weak/walls (no founder information) but selection is a
+designed mechanism. Impulse arms (v0.3.0) confound period
+with amplitude by construction. v0.4.0 D8 is best-of-set
+with selection bias by construction.
 
 ## Licence
 
