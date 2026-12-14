@@ -77,6 +77,33 @@ ordering and same C3 FAIL; C7 shuffled-reference sub-claim
 fails by 0.001 (shuffled CI 0.462 vs trauma + 0.03 bar
 0.461) — permutation-dependent, seed-sensitive.
 
+## v0.3.0 — Crystallization rhythm (seed 505, 7/8; robustness seed 606, 6/8)
+
+Jean's fragment (2026-12-13): "Crystallization flick tic tac
+tine interaction" — does rhythm change crystallization?
+Flick = pulsed self-knowing pinning (duty 50%, dwell
+T = 1..32 generations), tic-tac = alternating healthy/own
+reference, impulse = one strong generation every P. Baseline
+steady combined CI 0.593 replicates v0.2.0. Dose-matched
+flick CI(T): 0.602/0.598/0.603/0.606/0.604 at T1-16, 0.622
+at T32. No interior resonance (C3 FAIL, both seeds): the
+curve is flat then jumps at long dwell (T32 - T1 +0.019
+scored, +0.022 robustness) — sustained on-blocks at double
+amplitude crystallize more, a period effect but not a
+resonance peak. The small T1-16 flick gain over steady
+(+0.009 scored) does NOT replicate in robustness (+0.000,
+C2 FAIL there) — seed-sensitive, unresolved. Tic-tac beats
+steady mixed reference by +0.009 in both seeds (C5):
+alternation itself helps, though tic-tac (0.558-0.566)
+stays below steady healthy pinning. Half-dose peak-matched
+flick (0.553-0.568) never compensates for lost dose (C6).
+Impulse arms rise steeply with period (P4 0.617, P8 0.696,
+P16 0.773, founder 0.778) — amplitude nonlinearity/
+saturation by construction, not pure rhythm (C7, confound
+stated in prereg). Shuffled-reference flick falls below
+flipped-only (C8): rhythm without information does not
+crystallize.
+
 ## Files
 
 - `prereg_v0.1.0.md` — frozen claims C1-C10, falsification
@@ -94,17 +121,26 @@ fails by 0.001 (shuffled CI 0.462 vs trauma + 0.03 bar
   kept out of the package.
 - `test_selfknow.py` — pytest suite.
 - `results_v0.2.0.md` / `.json` — measured results.
+- `prereg_v0.3.0.md` — frozen claims C1-C8, pilot seed 299.
+- `flick.py` — v0.3.0 rhythm arms (imports genflip.py and
+  selfknow.py; earlier files intact).
+- `run_v030.py` — scored run, seed 505. Robustness seed 606
+  kept out of the package.
+- `test_flick.py` — pytest suite.
+- `results_v0.3.0.md` / `.json` — measured results.
 
 ## Honest limits
 
 Classical toy only. "Trauma", "generations", "specimen",
-"synergy", "evolution", "self-knowing", "crystallize", "DNA"
-are metaphors for pattern-copying dynamics. NO claims about
-real trauma, genetics, epigenetics, psychology,
-consciousness, or human evolution. One lattice, one shock
-geometry, one operating point; the healthy reference is the
-exact founder pattern (information-carrying control, not a
-demonstrated physical mechanism).
+"synergy", "evolution", "self-knowing", "crystallize", "DNA",
+"flick", "tic-tac" are metaphors for pattern-copying
+dynamics. NO claims about real trauma, genetics,
+epigenetics, psychology, consciousness, or human evolution.
+One lattice, one shock geometry, one operating point, one
+duty cycle (50%, v0.3.0); the healthy reference is the exact
+founder pattern (information-carrying control, not a
+demonstrated physical mechanism). Impulse arms confound
+period with amplitude by construction.
 
 ## Licence
 
